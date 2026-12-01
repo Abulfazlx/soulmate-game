@@ -1,0 +1,6 @@
+{
+  "name": "Ash & Penance",
+  "description": "A gothic 2D pixel-art Souls-like action adventure featuring parry-driven combat, an interconnected cathedral world, environmental storytelling, and a multi-phase boss encounter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
